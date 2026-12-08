@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T07:29:54.147914139Z",
-  "dataThrough": "2026-12-08T07:29:51.303228748Z",
+  "generated": "2026-12-08T07:54:53.802486263Z",
+  "dataThrough": "2026-12-08T07:54:51.222250167Z",
   "services": {
     "platforms": [
       {
@@ -11401,7 +11401,7 @@
       },
       {
         "name": "Activity Details",
-        "current": "down",
+        "current": "up",
         "days": [
           {
             "date": "2026-04-01",
@@ -12660,14 +12660,14 @@
           },
           {
             "date": "2026-12-08",
-            "upFrac": 1,
-            "worst": "up"
+            "upFrac": 0.9473550482233101,
+            "worst": "down"
           }
         ]
       },
       {
         "name": "Activity Uploads",
-        "current": "down",
+        "current": "up",
         "days": [
           {
             "date": "2026-04-01",
@@ -13926,8 +13926,8 @@
           },
           {
             "date": "2026-12-08",
-            "upFrac": 1,
-            "worst": "up"
+            "upFrac": 0.9473550482233101,
+            "worst": "down"
           }
         ]
       },
@@ -38875,11 +38875,13 @@
     },
     {
       "service": "Activity Uploads",
-      "start": "2026-12-08T07:29:51.303228748Z"
+      "start": "2026-12-08T07:29:51.303228748Z",
+      "end": "2026-12-08T07:54:51.222250167Z"
     },
     {
       "service": "Activity Details",
-      "start": "2026-12-08T07:29:51.303228748Z"
+      "start": "2026-12-08T07:29:51.303228748Z",
+      "end": "2026-12-08T07:54:51.222250167Z"
     }
   ]
 }
